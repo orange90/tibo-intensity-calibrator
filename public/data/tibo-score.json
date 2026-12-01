@@ -1,40 +1,40 @@
 {
-  "date": "2026-11-30",
-  "score": 15,
-  "stage": "笑TIBO",
-  "signalStrength": 0.5,
-  "signalKind": "banked",
-  "signalActive": false,
-  "postCount": 7,
-  "eventCount": 83,
-  "updatedAt": "2026-11-30T21:17:12.000Z",
+  "date": "2026-12-01",
+  "score": 30,
+  "stage": "圣TIBO",
+  "signalStrength": 1,
+  "signalKind": "reset",
+  "signalActive": true,
+  "postCount": 8,
+  "eventCount": 84,
+  "updatedAt": "2026-12-01T10:46:12.000Z",
   "recentTweets": [
+    {
+      "id": "2127647342405054646",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "at": "2026-12-01T06:13:50.000Z",
+      "replies": 2152,
+      "reposts": 584,
+      "likes": 10588
+    },
     {
       "id": "2125853628250599730",
       "url": "https://x.com/thsottiaux/status/2125853628250599730",
       "text": "Banked reset is online",
       "at": "2026-11-26T07:26:16.000Z",
-      "replies": 2203,
-      "reposts": 218,
-      "likes": 8951
+      "replies": 2277,
+      "reposts": 221,
+      "likes": 9050
     },
     {
       "id": "2125784147889393806",
       "url": "https://x.com/thsottiaux/status/2125784147889393806",
       "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
       "at": "2026-11-26T02:50:10.000Z",
-      "replies": 6558,
-      "reposts": 1007,
-      "likes": 19792
-    },
-    {
-      "id": "2125299467691987445",
-      "url": "https://x.com/thsottiaux/status/2125299467691987445",
-      "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-      "at": "2026-11-24T18:44:13.000Z",
-      "replies": 28,
-      "reposts": 3,
-      "likes": 186
+      "replies": 6565,
+      "reposts": 1008,
+      "likes": 19814
     }
   ]
 }

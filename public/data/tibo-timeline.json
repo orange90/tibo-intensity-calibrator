@@ -867,5 +867,16 @@
     "postCount": 7,
     "eventCount": 83,
     "updatedAt": "2026-11-30T21:17:12.000Z"
+  },
+  {
+    "date": "2026-12-01",
+    "score": 30,
+    "stage": "圣TIBO",
+    "signalStrength": 1,
+    "signalKind": "reset",
+    "signalActive": true,
+    "postCount": 8,
+    "eventCount": 84,
+    "updatedAt": "2026-12-01T10:46:12.000Z"
   }
 ]
