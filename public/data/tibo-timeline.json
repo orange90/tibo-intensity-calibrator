@@ -889,5 +889,16 @@
     "postCount": 8,
     "eventCount": 85,
     "updatedAt": "2026-12-02T08:52:12.000Z"
+  },
+  {
+    "date": "2026-12-03",
+    "score": 26,
+    "stage": "神TIBO",
+    "signalStrength": 0.85,
+    "signalKind": "reset",
+    "signalActive": false,
+    "postCount": 11,
+    "eventCount": 85,
+    "updatedAt": "2026-12-03T11:24:12.000Z"
   }
 ]

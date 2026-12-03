@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-02",
-  "score": 30,
-  "stage": "圣TIBO",
-  "signalStrength": 1,
+  "date": "2026-12-03",
+  "score": 26,
+  "stage": "神TIBO",
+  "signalStrength": 0.85,
   "signalKind": "reset",
-  "signalActive": true,
-  "postCount": 8,
+  "signalActive": false,
+  "postCount": 11,
   "eventCount": 85,
-  "updatedAt": "2026-12-02T08:52:12.000Z",
+  "updatedAt": "2026-12-03T11:24:12.000Z",
   "recentTweets": [
     {
-      "id": "2127987172976529572",
-      "url": "https://x.com/thsottiaux/status/2127987172976529572",
-      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
-      "at": "2026-12-02T04:44:12.000Z",
-      "replies": 1301,
-      "reposts": 318,
-      "likes": 5585
+      "id": "2128395632465576043",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "at": "2026-12-03T07:47:17.000Z",
+      "replies": 1395,
+      "reposts": 189,
+      "likes": 6651
     },
     {
-      "id": "2127647342405054646",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "at": "2026-12-01T06:13:50.000Z",
-      "replies": 5416,
-      "reposts": 858,
-      "likes": 18524
+      "id": "2128238343527989714",
+      "url": "https://x.com/thsottiaux/status/2128238343527989714",
+      "text": "At least we break things less",
+      "at": "2026-12-02T21:22:16.000Z",
+      "replies": 106,
+      "reposts": 2,
+      "likes": 1428
     },
     {
-      "id": "2125853628250599730",
-      "url": "https://x.com/thsottiaux/status/2125853628250599730",
-      "text": "Banked reset is online",
-      "at": "2026-11-26T07:26:16.000Z",
-      "replies": 2277,
-      "reposts": 221,
-      "likes": 9117
+      "id": "2128186557094097294",
+      "url": "https://x.com/thsottiaux/status/2128186557094097294",
+      "text": "👀",
+      "at": "2026-12-02T17:56:29.000Z",
+      "replies": 74,
+      "reposts": 2,
+      "likes": 660
     }
   ]
 }
