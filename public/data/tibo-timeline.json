@@ -900,5 +900,16 @@
     "postCount": 11,
     "eventCount": 85,
     "updatedAt": "2026-12-03T11:24:12.000Z"
+  },
+  {
+    "date": "2026-12-04",
+    "score": 21,
+    "stage": "硬TIBO",
+    "signalStrength": 0.7,
+    "signalKind": "reset",
+    "signalActive": false,
+    "postCount": 11,
+    "eventCount": 85,
+    "updatedAt": "2026-12-04T07:48:12.000Z"
   }
 ]

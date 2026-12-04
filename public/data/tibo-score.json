@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-03",
-  "score": 26,
-  "stage": "神TIBO",
-  "signalStrength": 0.85,
+  "date": "2026-12-04",
+  "score": 21,
+  "stage": "硬TIBO",
+  "signalStrength": 0.7,
   "signalKind": "reset",
   "signalActive": false,
   "postCount": 11,
   "eventCount": 85,
-  "updatedAt": "2026-12-03T11:24:12.000Z",
+  "updatedAt": "2026-12-04T07:48:12.000Z",
   "recentTweets": [
     {
       "id": "2128395632465576043",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "at": "2026-12-03T07:47:17.000Z",
-      "replies": 1395,
-      "reposts": 189,
-      "likes": 6651
+      "replies": 1945,
+      "reposts": 242,
+      "likes": 10725
     },
     {
       "id": "2128238343527989714",
       "url": "https://x.com/thsottiaux/status/2128238343527989714",
       "text": "At least we break things less",
       "at": "2026-12-02T21:22:16.000Z",
-      "replies": 106,
+      "replies": 118,
       "reposts": 2,
-      "likes": 1428
+      "likes": 1733
     },
     {
       "id": "2128186557094097294",
       "url": "https://x.com/thsottiaux/status/2128186557094097294",
       "text": "👀",
       "at": "2026-12-02T17:56:29.000Z",
-      "replies": 74,
+      "replies": 78,
       "reposts": 2,
-      "likes": 660
+      "likes": 715
     }
   ]
 }
