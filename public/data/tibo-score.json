@@ -1,22 +1,22 @@
 {
   "date": "2026-12-06",
-  "score": 21,
-  "stage": "硬TIBO",
-  "signalStrength": 0.7,
+  "score": 17,
+  "stage": "笑TIBO",
+  "signalStrength": 0.55,
   "signalKind": "reset",
   "signalActive": false,
   "postCount": 11,
   "eventCount": 85,
-  "updatedAt": "2026-12-06T07:20:12.000Z",
+  "updatedAt": "2026-12-06T17:00:56.000Z",
   "recentTweets": [
     {
       "id": "2128395632465576043",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "at": "2026-12-03T07:47:17.000Z",
-      "replies": 2085,
+      "replies": 2120,
       "reposts": 253,
-      "likes": 11454
+      "likes": 11490
     },
     {
       "id": "2128238343527989714",
@@ -25,7 +25,7 @@
       "at": "2026-12-02T21:22:16.000Z",
       "replies": 124,
       "reposts": 2,
-      "likes": 1809
+      "likes": 1810
     },
     {
       "id": "2128186557094097294",

@@ -925,13 +925,13 @@
   },
   {
     "date": "2026-12-06",
-    "score": 21,
-    "stage": "硬TIBO",
-    "signalStrength": 0.7,
+    "score": 17,
+    "stage": "笑TIBO",
+    "signalStrength": 0.55,
     "signalKind": "reset",
     "signalActive": false,
     "postCount": 11,
     "eventCount": 85,
-    "updatedAt": "2026-12-06T07:20:12.000Z"
+    "updatedAt": "2026-12-06T17:00:56.000Z"
   }
 ]
