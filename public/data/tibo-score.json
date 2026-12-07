@@ -5,18 +5,18 @@
   "signalStrength": 0.55,
   "signalKind": "reset",
   "signalActive": false,
-  "postCount": 11,
+  "postCount": 10,
   "eventCount": 85,
-  "updatedAt": "2026-12-07T07:54:12.000Z",
+  "updatedAt": "2026-12-07T21:45:56.000Z",
   "recentTweets": [
     {
       "id": "2128395632465576043",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "at": "2026-12-03T07:47:17.000Z",
-      "replies": 2155,
-      "reposts": 254,
-      "likes": 11527
+      "replies": 2195,
+      "reposts": 255,
+      "likes": 11557
     },
     {
       "id": "2128238343527989714",
