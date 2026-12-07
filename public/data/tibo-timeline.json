@@ -933,5 +933,16 @@
     "postCount": 11,
     "eventCount": 85,
     "updatedAt": "2026-12-06T23:16:12.000Z"
+  },
+  {
+    "date": "2026-12-07",
+    "score": 17,
+    "stage": "笑TIBO",
+    "signalStrength": 0.55,
+    "signalKind": "reset",
+    "signalActive": false,
+    "postCount": 11,
+    "eventCount": 85,
+    "updatedAt": "2026-12-07T07:54:12.000Z"
   }
 ]
