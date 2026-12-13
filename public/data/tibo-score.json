@@ -1,31 +1,31 @@
 {
   "date": "2026-12-13",
-  "score": 26,
-  "stage": "神TIBO",
-  "signalStrength": 0.85,
+  "score": 21,
+  "stage": "硬TIBO",
+  "signalStrength": 0.7,
   "signalKind": "reset",
   "signalActive": false,
   "postCount": 12,
   "eventCount": 87,
-  "updatedAt": "2026-12-13T02:46:12.000Z",
+  "updatedAt": "2026-12-13T17:27:12.000Z",
   "recentTweets": [
     {
       "id": "2131850404975788448",
       "url": "https://x.com/thsottiaux/status/2131850404975788448",
       "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
       "at": "2026-12-12T20:35:19.000Z",
-      "replies": 199,
-      "reposts": 11,
-      "likes": 1311
+      "replies": 325,
+      "reposts": 16,
+      "likes": 2181
     },
     {
       "id": "2131631435949961222",
       "url": "https://x.com/thsottiaux/status/2131631435949961222",
       "text": "What's XQC",
       "at": "2026-12-12T06:05:12.000Z",
-      "replies": 109,
-      "reposts": 34,
-      "likes": 3528
+      "replies": 110,
+      "reposts": 35,
+      "likes": 3604
     },
     {
       "id": "2131602423676641488",

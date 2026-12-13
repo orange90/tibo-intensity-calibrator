@@ -980,13 +980,13 @@
   },
   {
     "date": "2026-12-13",
-    "score": 26,
-    "stage": "神TIBO",
-    "signalStrength": 0.85,
+    "score": 21,
+    "stage": "硬TIBO",
+    "signalStrength": 0.7,
     "signalKind": "reset",
     "signalActive": false,
     "postCount": 12,
     "eventCount": 87,
-    "updatedAt": "2026-12-13T02:46:12.000Z"
+    "updatedAt": "2026-12-13T17:27:12.000Z"
   }
 ]
