@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "score": 26,
   "stage": "神TIBO",
   "signalStrength": 0.85,
   "signalKind": "reset",
   "signalActive": false,
-  "postCount": 11,
+  "postCount": 12,
   "eventCount": 87,
-  "updatedAt": "2026-12-12T10:57:12.000Z",
+  "updatedAt": "2026-12-13T02:46:12.000Z",
   "recentTweets": [
+    {
+      "id": "2131850404975788448",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "at": "2026-12-12T20:35:19.000Z",
+      "replies": 199,
+      "reposts": 11,
+      "likes": 1311
+    },
     {
       "id": "2131631435949961222",
       "url": "https://x.com/thsottiaux/status/2131631435949961222",
       "text": "What's XQC",
       "at": "2026-12-12T06:05:12.000Z",
-      "replies": 76,
-      "reposts": 13,
-      "likes": 1428
+      "replies": 109,
+      "reposts": 34,
+      "likes": 3528
     },
     {
       "id": "2131602423676641488",
       "url": "https://x.com/thsottiaux/status/2131602423676641488",
       "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
       "at": "2026-12-12T04:09:55.000Z",
-      "replies": 1162,
-      "reposts": 352,
-      "likes": 8100
-    },
-    {
-      "id": "2131498097675243777",
-      "url": "https://x.com/thsottiaux/status/2131498097675243777",
-      "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
-      "at": "2026-12-11T21:15:22.000Z",
-      "replies": 182,
-      "reposts": 59,
-      "likes": 5004
+      "replies": 1253,
+      "reposts": 395,
+      "likes": 9953
     }
   ]
 }
