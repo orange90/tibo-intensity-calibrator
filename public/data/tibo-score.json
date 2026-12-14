@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "score": 21,
   "stage": "硬TIBO",
   "signalStrength": 0.7,
   "signalKind": "reset",
   "signalActive": false,
-  "postCount": 12,
+  "postCount": 15,
   "eventCount": 87,
-  "updatedAt": "2026-12-13T17:27:12.000Z",
+  "updatedAt": "2026-12-14T07:44:12.000Z",
   "recentTweets": [
     {
-      "id": "2131850404975788448",
-      "url": "https://x.com/thsottiaux/status/2131850404975788448",
-      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
-      "at": "2026-12-12T20:35:19.000Z",
-      "replies": 325,
-      "reposts": 16,
-      "likes": 2181
+      "id": "2132328102026199477",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+      "at": "2026-12-14T04:13:30.000Z",
+      "replies": 129,
+      "reposts": 39,
+      "likes": 3445
     },
     {
-      "id": "2131631435949961222",
-      "url": "https://x.com/thsottiaux/status/2131631435949961222",
-      "text": "What's XQC",
-      "at": "2026-12-12T06:05:12.000Z",
-      "replies": 110,
-      "reposts": 35,
-      "likes": 3604
+      "id": "2132228712339001574",
+      "url": "https://x.com/thsottiaux/status/2132228712339001574",
+      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+      "at": "2026-12-13T21:38:34.000Z",
+      "replies": 183,
+      "reposts": 68,
+      "likes": 4316
     },
     {
-      "id": "2131602423676641488",
-      "url": "https://x.com/thsottiaux/status/2131602423676641488",
-      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
-      "at": "2026-12-12T04:09:55.000Z",
-      "replies": 1253,
-      "reposts": 395,
-      "likes": 9953
+      "id": "2132177882277662828",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "at": "2026-12-13T18:16:35.000Z",
+      "replies": 252,
+      "reposts": 60,
+      "likes": 2705
     }
   ]
 }
