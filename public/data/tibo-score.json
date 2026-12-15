@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-14",
-  "score": 21,
-  "stage": "硬TIBO",
-  "signalStrength": 0.7,
+  "date": "2026-12-15",
+  "score": 17,
+  "stage": "笑TIBO",
+  "signalStrength": 0.55,
   "signalKind": "reset",
   "signalActive": false,
   "postCount": 15,
   "eventCount": 87,
-  "updatedAt": "2026-12-14T07:44:12.000Z",
+  "updatedAt": "2026-12-15T04:57:12.000Z",
   "recentTweets": [
     {
       "id": "2132328102026199477",
       "url": "https://x.com/thsottiaux/status/2132328102026199477",
       "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
       "at": "2026-12-14T04:13:30.000Z",
-      "replies": 129,
-      "reposts": 39,
-      "likes": 3445
+      "replies": 184,
+      "reposts": 58,
+      "likes": 6797
     },
     {
       "id": "2132228712339001574",
@@ -25,16 +25,16 @@
       "at": "2026-12-13T21:38:34.000Z",
       "replies": 183,
       "reposts": 68,
-      "likes": 4316
+      "likes": 4344
     },
     {
       "id": "2132177882277662828",
       "url": "https://x.com/thsottiaux/status/2132177882277662828",
       "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
       "at": "2026-12-13T18:16:35.000Z",
-      "replies": 252,
-      "reposts": 60,
-      "likes": 2705
+      "replies": 282,
+      "reposts": 66,
+      "likes": 2975
     }
   ]
 }
