@@ -1,14 +1,23 @@
 {
   "date": "2026-12-19",
-  "score": 17,
-  "stage": "笑TIBO",
-  "signalStrength": 0.55,
+  "score": 30,
+  "stage": "圣TIBO",
+  "signalStrength": 1,
   "signalKind": "reset",
-  "signalActive": false,
-  "postCount": 10,
-  "eventCount": 87,
-  "updatedAt": "2026-12-19T01:59:12.000Z",
+  "signalActive": true,
+  "postCount": 11,
+  "eventCount": 88,
+  "updatedAt": "2026-12-19T07:47:12.000Z",
   "recentTweets": [
+    {
+      "id": "2134162240869916889",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+      "at": "2026-12-19T05:41:43.000Z",
+      "replies": 1739,
+      "reposts": 793,
+      "likes": 11360
+    },
     {
       "id": "2132328102026199477",
       "url": "https://x.com/thsottiaux/status/2132328102026199477",
@@ -26,15 +35,6 @@
       "replies": 183,
       "reposts": 68,
       "likes": 4344
-    },
-    {
-      "id": "2132177882277662828",
-      "url": "https://x.com/thsottiaux/status/2132177882277662828",
-      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-      "at": "2026-12-13T18:16:35.000Z",
-      "replies": 282,
-      "reposts": 66,
-      "likes": 2975
     }
   ]
 }
