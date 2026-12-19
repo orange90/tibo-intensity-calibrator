@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-01",
-    "score": 30,
-    "stage": "圣TIBO",
-    "signalStrength": 1,
-    "signalKind": "reset",
-    "signalActive": true,
-    "postCount": 28,
-    "eventCount": 59,
-    "updatedAt": "2026-09-01T21:42:47.000Z"
-  },
-  {
     "date": "2026-09-02",
     "score": 21,
     "stage": "硬TIBO",
@@ -988,5 +977,16 @@
     "postCount": 10,
     "eventCount": 87,
     "updatedAt": "2026-12-18T22:41:12.000Z"
+  },
+  {
+    "date": "2026-12-19",
+    "score": 17,
+    "stage": "笑TIBO",
+    "signalStrength": 0.55,
+    "signalKind": "reset",
+    "signalActive": false,
+    "postCount": 10,
+    "eventCount": 87,
+    "updatedAt": "2026-12-19T01:59:12.000Z"
   }
 ]
