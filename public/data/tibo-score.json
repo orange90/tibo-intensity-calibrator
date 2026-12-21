@@ -7,34 +7,34 @@
   "signalActive": false,
   "postCount": 13,
   "eventCount": 89,
-  "updatedAt": "2026-12-21T08:44:12.000Z",
+  "updatedAt": "2026-12-21T18:51:12.000Z",
   "recentTweets": [
     {
       "id": "2134450744753549321",
       "url": "https://x.com/thsottiaux/status/2134450744753549321",
       "text": "Alex, we have other users",
       "at": "2026-12-20T00:48:08.000Z",
-      "replies": 75,
-      "reposts": 1,
-      "likes": 854
+      "replies": 76,
+      "reposts": 2,
+      "likes": 908
     },
     {
       "id": "2134413765903069224",
       "url": "https://x.com/thsottiaux/status/2134413765903069224",
       "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
       "at": "2026-12-19T22:21:11.000Z",
-      "replies": 4226,
-      "reposts": 366,
-      "likes": 13109
+      "replies": 4311,
+      "reposts": 367,
+      "likes": 13380
     },
     {
       "id": "2134162240869916889",
       "url": "https://x.com/thsottiaux/status/2134162240869916889",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
       "at": "2026-12-19T05:41:43.000Z",
-      "replies": 4134,
+      "replies": 4144,
       "reposts": 1619,
-      "likes": 31726
+      "likes": 31797
     }
   ]
 }
