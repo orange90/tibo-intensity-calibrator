@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-22",
-  "score": 21,
-  "stage": "硬TIBO",
-  "signalStrength": 0.7,
+  "date": "2026-12-23",
+  "score": 17,
+  "stage": "笑TIBO",
+  "signalStrength": 0.55,
   "signalKind": "reset",
   "signalActive": false,
   "postCount": 13,
   "eventCount": 89,
-  "updatedAt": "2026-12-22T21:53:12.000Z",
+  "updatedAt": "2026-12-23T02:12:12.000Z",
   "recentTweets": [
     {
       "id": "2134450744753549321",
@@ -23,9 +23,9 @@
       "url": "https://x.com/thsottiaux/status/2134413765903069224",
       "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
       "at": "2026-12-19T22:21:11.000Z",
-      "replies": 4366,
+      "replies": 4373,
       "reposts": 367,
-      "likes": 13482
+      "likes": 13489
     },
     {
       "id": "2134162240869916889",
