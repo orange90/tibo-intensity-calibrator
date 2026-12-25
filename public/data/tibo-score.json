@@ -5,18 +5,27 @@
   "signalStrength": 1,
   "signalKind": "reset",
   "signalActive": true,
-  "postCount": 13,
-  "eventCount": 90,
-  "updatedAt": "2026-12-25T19:44:12.000Z",
+  "postCount": 12,
+  "eventCount": 91,
+  "updatedAt": "2026-12-25T23:54:12.000Z",
   "recentTweets": [
+    {
+      "id": "2136595292728484104",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+      "at": "2026-12-25T22:49:48.000Z",
+      "replies": 1195,
+      "reposts": 379,
+      "likes": 6557
+    },
     {
       "id": "2136547424890200433",
       "url": "https://x.com/thsottiaux/status/2136547424890200433",
       "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
       "at": "2026-12-25T19:39:35.000Z",
-      "replies": 126,
-      "reposts": 40,
-      "likes": 571
+      "replies": 2948,
+      "reposts": 601,
+      "likes": 10648
     },
     {
       "id": "2135894450614550969",
@@ -24,17 +33,8 @@
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
       "at": "2026-12-24T00:24:54.000Z",
       "replies": 6493,
-      "reposts": 667,
-      "likes": 14060
-    },
-    {
-      "id": "2134450744753549321",
-      "url": "https://x.com/thsottiaux/status/2134450744753549321",
-      "text": "Alex, we have other users",
-      "at": "2026-12-20T00:48:08.000Z",
-      "replies": 76,
-      "reposts": 2,
-      "likes": 936
+      "reposts": 673,
+      "likes": 14181
     }
   ]
 }
