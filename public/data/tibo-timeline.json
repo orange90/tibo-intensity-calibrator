@@ -980,13 +980,13 @@
   },
   {
     "date": "2026-12-25",
-    "score": 17,
-    "stage": "笑TIBO",
-    "signalStrength": 0.55,
+    "score": 30,
+    "stage": "圣TIBO",
+    "signalStrength": 1,
     "signalKind": "reset",
-    "signalActive": false,
-    "postCount": 14,
-    "eventCount": 89,
-    "updatedAt": "2026-12-25T13:34:12.000Z"
+    "signalActive": true,
+    "postCount": 13,
+    "eventCount": 90,
+    "updatedAt": "2026-12-25T19:44:12.000Z"
   }
 ]
