@@ -7,34 +7,34 @@
   "signalActive": true,
   "postCount": 15,
   "eventCount": 92,
-  "updatedAt": "2026-12-27T01:24:12.000Z",
+  "updatedAt": "2026-12-27T08:41:12.000Z",
   "recentTweets": [
     {
       "id": "2136996318010884315",
       "url": "https://x.com/thsottiaux/status/2136996318010884315",
       "text": "Better be on top of your token game with a name like that",
       "at": "2026-12-27T01:23:20.000Z",
-      "replies": 7,
-      "reposts": 0,
-      "likes": 12
+      "replies": 165,
+      "reposts": 15,
+      "likes": 2523
     },
     {
       "id": "2136995950824673692",
       "url": "https://x.com/thsottiaux/status/2136995950824673692",
       "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
       "at": "2026-12-27T01:21:52.000Z",
-      "replies": 222,
-      "reposts": 69,
-      "likes": 766
+      "replies": 2690,
+      "reposts": 820,
+      "likes": 15042
     },
     {
       "id": "2136995636528726368",
       "url": "https://x.com/thsottiaux/status/2136995636528726368",
       "text": "Was stuck, got through",
       "at": "2026-12-27T01:20:37.000Z",
-      "replies": 11,
-      "reposts": 0,
-      "likes": 12
+      "replies": 18,
+      "reposts": 2,
+      "likes": 94
     }
   ]
 }
