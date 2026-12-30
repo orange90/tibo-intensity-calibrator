@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "score": 26,
-    "stage": "神TIBO",
-    "signalStrength": 0.85,
-    "signalKind": "reset",
-    "signalActive": false,
-    "postCount": 21,
-    "eventCount": 63,
-    "updatedAt": "2026-10-01T23:07:31.000Z"
-  },
-  {
     "date": "2026-10-02",
     "score": 26,
     "stage": "神TIBO",
@@ -988,5 +977,16 @@
     "postCount": 14,
     "eventCount": 94,
     "updatedAt": "2026-12-29T18:44:12.000Z"
+  },
+  {
+    "date": "2026-12-30",
+    "score": 30,
+    "stage": "圣TIBO",
+    "signalStrength": 1,
+    "signalKind": "reset",
+    "signalActive": true,
+    "postCount": 14,
+    "eventCount": 94,
+    "updatedAt": "2026-12-30T00:27:12.000Z"
   }
 ]
