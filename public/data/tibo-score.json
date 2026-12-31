@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "score": 30,
   "stage": "圣TIBO",
   "signalStrength": 1,
   "signalKind": "reset",
   "signalActive": true,
-  "postCount": 16,
+  "postCount": 19,
   "eventCount": 95,
-  "updatedAt": "2026-12-30T21:59:12.000Z",
+  "updatedAt": "2026-12-31T02:33:12.000Z",
   "recentTweets": [
     {
-      "id": "2138391202001297668",
-      "url": "https://x.com/thsottiaux/status/2138391202001297668",
-      "text": "Really stunning. Sad you can't ride the bikes.",
-      "at": "2026-12-30T21:46:06.000Z",
-      "replies": 26,
-      "reposts": 1,
-      "likes": 133
+      "id": "2138427656140116438",
+      "url": "https://x.com/thsottiaux/status/2138427656140116438",
+      "text": "Not today, not today",
+      "at": "2026-12-31T00:10:57.000Z",
+      "replies": 1040,
+      "reposts": 103,
+      "likes": 4733
     },
     {
-      "id": "2138086935554113935",
-      "url": "https://x.com/thsottiaux/status/2138086935554113935",
-      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
-      "at": "2026-12-30T01:37:03.000Z",
-      "replies": 4798,
-      "reposts": 873,
-      "likes": 22367
+      "id": "2138418160546218012",
+      "url": "https://x.com/thsottiaux/status/2138418160546218012",
+      "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+      "at": "2026-12-30T23:33:14.000Z",
+      "replies": 53,
+      "reposts": 7,
+      "likes": 310
     },
     {
-      "id": "2137714741552595054",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "text": "We will reset again tomorrow",
-      "at": "2026-12-29T00:58:05.000Z",
-      "replies": 1652,
-      "reposts": 947,
-      "likes": 18539
+      "id": "2138400778054504849",
+      "url": "https://x.com/thsottiaux/status/2138400778054504849",
+      "text": "Thank you codex",
+      "at": "2026-12-30T22:24:09.000Z",
+      "replies": 96,
+      "reposts": 12,
+      "likes": 1140
     }
   ]
 }
