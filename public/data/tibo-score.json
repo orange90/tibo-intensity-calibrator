@@ -5,36 +5,36 @@
   "signalStrength": 1,
   "signalKind": "reset",
   "signalActive": true,
-  "postCount": 22,
-  "eventCount": 97,
-  "updatedAt": "2027-01-01T00:21:12.000Z",
+  "postCount": 25,
+  "eventCount": 98,
+  "updatedAt": "2027-01-01T08:08:12.000Z",
   "recentTweets": [
     {
-      "id": "2138509895813218755",
-      "url": "https://x.com/thsottiaux/status/2138509895813218755",
-      "text": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
-      "at": "2026-12-31T05:37:45.000Z",
-      "replies": 43,
-      "reposts": 17,
-      "likes": 1732
+      "id": "2138862147052646419",
+      "url": "https://x.com/thsottiaux/status/2138862147052646419",
+      "text": "Keep the mystery alive",
+      "at": "2027-01-01T04:57:28.000Z",
+      "replies": 35,
+      "reposts": 3,
+      "likes": 316
     },
     {
-      "id": "2138509638547222619",
-      "url": "https://x.com/thsottiaux/status/2138509638547222619",
-      "text": "Tomorrow = Reset",
-      "at": "2026-12-31T05:36:44.000Z",
-      "replies": 621,
-      "reposts": 522,
-      "likes": 11773
+      "id": "2138859167104557308",
+      "url": "https://x.com/thsottiaux/status/2138859167104557308",
+      "text": "It’s been a pretty expensive but fun week",
+      "at": "2027-01-01T04:45:38.000Z",
+      "replies": 158,
+      "reposts": 22,
+      "likes": 2367
     },
     {
-      "id": "2138488687654748540",
-      "url": "https://x.com/thsottiaux/status/2138488687654748540",
-      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
-      "at": "2026-12-31T04:13:28.000Z",
-      "replies": 7245,
-      "reposts": 3027,
-      "likes": 66403
+      "id": "2138805081932001443",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+      "at": "2027-01-01T01:10:43.000Z",
+      "replies": 3414,
+      "reposts": 829,
+      "likes": 27711
     }
   ]
 }
