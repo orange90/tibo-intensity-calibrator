@@ -5,36 +5,36 @@
   "signalStrength": 1,
   "signalKind": "reset",
   "signalActive": true,
-  "postCount": 26,
+  "postCount": 25,
   "eventCount": 98,
-  "updatedAt": "2027-01-02T03:22:12.000Z",
+  "updatedAt": "2027-01-02T11:20:12.000Z",
   "recentTweets": [
     {
       "id": "2139094921131041121",
       "url": "https://x.com/thsottiaux/status/2139094921131041121",
       "text": "Sir, I’m in charge of resets",
       "at": "2027-01-01T20:22:26.000Z",
-      "replies": 211,
-      "reposts": 64,
-      "likes": 4007
+      "replies": 249,
+      "reposts": 79,
+      "likes": 5050
     },
     {
       "id": "2138862147052646419",
       "url": "https://x.com/thsottiaux/status/2138862147052646419",
       "text": "Keep the mystery alive",
       "at": "2027-01-01T04:57:28.000Z",
-      "replies": 54,
+      "replies": 55,
       "reposts": 7,
-      "likes": 817
+      "likes": 883
     },
     {
       "id": "2138859167104557308",
       "url": "https://x.com/thsottiaux/status/2138859167104557308",
       "text": "It’s been a pretty expensive but fun week",
       "at": "2027-01-01T04:45:38.000Z",
-      "replies": 223,
+      "replies": 226,
       "reposts": 37,
-      "likes": 4430
+      "likes": 4505
     }
   ]
 }
